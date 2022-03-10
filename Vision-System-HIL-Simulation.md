@@ -8,9 +8,9 @@ target localization program
 ### 1. Set up ROS nodes.
 I. Open and source a new terminal. Launch raspicam_node.
 
-`cd ~/catkin_ws/\n
-source ./devel/setup.bash`
-roslaunch raspicam_node camerav2_1280x720_g9.launch`
+>`cd ~/catkin_ws/`
+>`source ./devel/setup.bash`
+>`roslaunch raspicam_node camerav2_1280x720_g9.launch`
 
 II. Open and source new terminal. Launch g9_target_detection.
 
